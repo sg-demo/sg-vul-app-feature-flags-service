@@ -1,0 +1,4 @@
+image:
+  repository: registry.sg-vul-app.example/feature-flags-service
+  tag: "1.0.8"
+replicaCount: 2
