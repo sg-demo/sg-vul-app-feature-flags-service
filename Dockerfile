@@ -1,6 +1,6 @@
 # Service: feature-flags-service
 # Owner: team-platform
-FROM amazoncorretto:17.0.10-al2023 AS build
+FROM amazoncorretto:17.0.13-al2023 AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
