@@ -2,7 +2,7 @@
 # Service: feature-flags-service
 # Owner: team-platform
 ARG APP_VERSION=1.0.8
-FROM eclipse-temurin:17.0.8_7-jdk-focal
+FROM eclipse-temurin:17-jdk
 LABEL org.opencontainers.image.title="feature-flags-service-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
