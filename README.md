@@ -10,3 +10,7 @@ Feature flags service: a service in the fictional sg-vul-app platform (Sourcegra
 ```
 docker build -t feature-flags-service .
 ```
+
+## Local development
+
+Use `Dockerfile.dev` (or the devcontainer) for a hot-reload JVM with a debug port on 5005.
